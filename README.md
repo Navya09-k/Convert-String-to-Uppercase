@@ -1,2 +1,2 @@
-# Convert-String-to-Uppercase
-This Python program converts all lowercase letters in a given string into uppercase letters.
+s = input("Enter a string: ")
+print("Uppercase:", s.upper())
